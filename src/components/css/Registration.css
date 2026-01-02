@@ -1,0 +1,41 @@
+.reg-container {
+  max-width: 100%;
+  padding: 30px 15px;
+  margin: auto;
+  background: #a1c4fd;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.regForm {
+  background: white;
+  width: 500px;
+  margin: auto;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.reg-input,
+.reg-button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.reg-button {
+  background: #2c3e50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.reg-button:hover {
+  background: #1a252f;
+}
+/* p{
+            color: red;
+            text-align: start;
+        } */

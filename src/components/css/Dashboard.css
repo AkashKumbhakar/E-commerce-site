@@ -1,0 +1,76 @@
+.dashboard-container {
+  max-width: 100%;
+  padding: 30px 15px;
+  margin: auto;
+  background: #a1c4fd;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  box-sizing: border-box;
+  
+}
+
+.dashboard-img{
+    object-fit: cover;
+    height: 100px;
+    width: 100px;
+    padding: 10px;
+}
+.span-txt{
+  font-size: 25px;
+  
+}
+.dashboardButton {
+  width: 20%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.dashboardButton {
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.edit-btn{
+   border: none; 
+  outline: none; 
+  background: none; 
+  background-color: transparent;
+  color: blue; 
+  padding: 0;
+  margin-left: 10%
+}
+.del-btn{
+   border: none; 
+  outline: none;
+  background: none; 
+  background-color: transparent; 
+  color: red; 
+  padding: 0;
+  margin-right: 10%;
+  margin-top: 10px;
+}
+.reg-input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.submit-btn {
+  /* background: #2c3e50; */
+  /* color: white; */
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* .submit-btn:hover {
+  background: #1a252f;
+} */
